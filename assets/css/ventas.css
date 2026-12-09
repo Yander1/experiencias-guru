@@ -1,0 +1,43 @@
+/* Registro de ventas (/ventas): usa los estilos del checkout; aquí solo lo propio de esta página. */
+/* El checkout en móvil esconde sus botones (usa una barra fija); aquí no hay barra: los botones se ven siempre. */
+.is-ventas { padding-bottom: 0 !important; }
+.is-ventas .step__cta { display: flex; }
+.ventas__login { max-width: 460px; }
+.ventas__gap { margin-top: 18px; }
+.ventas__top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.ventas__user { margin: 0 0 22px; font-size: .92rem; color: var(--ink-soft); }
+.ventas__user .step__edit { padding: 0; }
+
+.ventas__tabs { display: inline-flex; gap: 4px; padding: 4px; margin-bottom: 18px; border-radius: 999px; background: #ececec; }
+.ventas__tabs button { border: 0; padding: 10px 18px; border-radius: 999px; background: none; font: inherit; font-size: .9rem; font-weight: 700; color: var(--ink-soft); cursor: pointer; }
+.ventas__tabs button.is-active { background: var(--black); color: #fff; }
+
+select.input { appearance: none; padding-right: 40px; cursor: pointer;
+  background: var(--bg-light) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 16px center; }
+select.input:focus { background-color: #fff; }
+.ventas__nota { height: auto; min-height: 70px; padding: 12px 14px; font: inherit; resize: vertical; }
+.ventas__medios { margin: 0 0 18px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+
+.attendee { margin-top: 16px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; }
+.attendee__title { margin: 0 0 12px; font-weight: 800; }
+.ventas__done .step__num { background: var(--black); color: var(--accent); }
+
+.ventas__filters { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin-bottom: 16px; }
+.ventas__filters .field { flex: 1 1 150px; }
+.ventas__filters .btn { height: 50px; padding: 0 26px; }
+.ventas__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+.ventas__stats div { display: grid; gap: 2px; padding: 14px 16px; border-radius: 14px; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.ventas__stats span { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--ink-soft); }
+.ventas__stats strong { font-size: 1.25rem; font-weight: 900; }
+.sale { display: flex; justify-content: space-between; gap: 14px; padding: 14px 16px; margin-bottom: 8px; border-radius: 14px; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.sale__main { display: grid; gap: 2px; min-width: 0; }
+.sale__main span { font-size: .9rem; }
+.sale small { font-size: .78rem; color: var(--ink-soft); }
+.sale__total { display: grid; justify-items: end; align-content: start; text-align: right; white-space: nowrap; }
+.sale.is-void { opacity: .55; }
+.sale.is-void .sale__total strong { text-decoration: line-through; }
+@media (max-width: 560px) {
+  .ventas__tabs { display: flex; }
+  .ventas__tabs button { flex: 1; }
+  .ventas__stats strong { font-size: 1.05rem; }
+}

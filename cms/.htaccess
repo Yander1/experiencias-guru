@@ -1,0 +1,82 @@
+# ============================================================================
+# Canonical backend .htaccess     →  public_html/cms/.htaccess
+# ----------------------------------------------------------------------------
+# The backend lives at /cms. Its admin, login, assets and REST API stay
+# reachable; the backend's own public frontend is disabled (returns 404) and
+# kept out of search engines. The real frontend is the static site at the root.
+# ============================================================================
+
+# BEGIN headless-cms
+<IfModule mod_passenger.c>
+  PassengerEnabled off
+</IfModule>
+# END headless-cms
+
+# The site root sets "DirectoryIndex index.html"; restore index.php here so the
+# backend's directories (admin, etc.) resolve to WordPress instead of 403-ing.
+DirectoryIndex index.php index.html
+
+# Keep everything under /cms out of search indexes.
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow, noarchive"
+</IfModule>
+
+# XML-RPC is not used — deny it.
+<Files xmlrpc.php>
+  Require all denied
+</Files>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /cms/
+
+  # Pasarelas de pago (Mercado Pago, Niubiz…): el cliente paga en order-pay, sus
+  # avisos llegan por wc-api y el cliente vuelve del pago por order-received.
+  # WordPress los atiende (el mu-plugin gm-experiencias manda order-received a la
+  # página del pedido en el sitio).
+  RewriteCond %{QUERY_STRING} (^|&)(wc-api|order-received|order-pay)= [NC]
+  RewriteRule ^$ index.php [L]
+  RewriteRule ^wc-api/ index.php [L]
+  RewriteRule (^|/)order-(received|pay)/ index.php [L]
+
+  # Niubiz: su plugin busca sus archivos (JS y la API que confirma el pago) en la carpeta
+  # "niubiz_woocommerce", pero quedó instalado con otro nombre. Si se reinstala con otro
+  # sufijo, actualizar aquí el nombre de la carpeta.
+  RewriteRule ^wp-content/plugins/niubiz_woocommerce/api/?$ wp-content/plugins/niubiz_woocommerce-0jQK5h6zqrJiGaV5/api/index.php [L]
+  RewriteRule ^wp-content/plugins/niubiz_woocommerce/(.+)$ wp-content/plugins/niubiz_woocommerce-0jQK5h6zqrJiGaV5/$1 [L]
+
+  # The /cms/ home is a WordPress frontend page → not served headless.
+  RewriteRule ^$ - [R=404,L]
+
+  # Front controller passthrough (the REST API resolves through it).
+  RewriteRule ^index\.php$ - [L]
+
+  # Allow the REST API — needed to read content and by the AI Assistant.
+  RewriteRule ^wp-json/ index.php [L]
+
+  # Serve real files and directories: admin, login, wp-content, wp-includes, uploads…
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Anything else is the WordPress frontend (permalinks, feeds, archives) → 404.
+  # The MU plugin enforces the same at the WordPress level for the
+  # front-controller (index.php?p=) edge that .htaccess can't see.
+  RewriteRule ^ - [R=404,L]
+</IfModule>
+
+# BEGIN WordPress
+# Las directivas (líneas) entre «BEGIN WordPress» y «END WordPress» son
+# generadas dinámicamente y solo deberían ser modificadas mediante filtros de WordPress.
+# Cualquier cambio en las directivas que hay entre esos marcadores serán sobrescritas.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /cms/
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /cms/index.php [L]
+</IfModule>
+
+# END WordPress

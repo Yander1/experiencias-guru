@@ -1,0 +1,1266 @@
+{
+    "generado": "2026-11-17T12:50:21-05:00",
+    "eventos": [
+        {
+            "id": 24,
+            "slug": "masterclass-de-ventas-lima-noviembre",
+            "slugs_anteriores": [
+                "masterclass-de-ventas-lima"
+            ],
+            "nombre": "Masterclass de ventas | Lima Noviembre",
+            "etiqueta": "Masterclass de ventas",
+            "subtitulo": "¿Por qué no vendo más? Ventas y gestión comercial",
+            "resumen": "<p><strong>Vender poco no es el problema: es el síntoma.</strong> La causa puede estar en tu oferta, tu canal, tu mensaje o tu equipo, y casi nunca es una sola. Si no la encuentras, cualquier esfuerzo por vender más se pierde.</p>",
+            "descripcion": "<h3>¿Te pasa esto?</h3>\n<ul>\n<li>Trabajas más, pero <strong>tus ventas no crecen</strong>.</li>\n<li>Bajas precios y <strong>los clientes igual se van</strong>.</li>\n<li>Tu equipo vende por intuición, <strong>sin un método</strong>.</li>\n<li>No sabes en qué parte del proceso <strong>pierdes al cliente</strong>.</li>\n</ul>\n<p>En este masterclass, Pedro José de Zavala, autor del bestseller «¿Por qué no vendo más?», te ayuda a encontrar esa causa y a salir con un plan para aplicar desde la semana siguiente.</p>\n",
+            "inicio": "2026-11-17T19:00:00-05:00",
+            "fin": "2026-11-17T22:00:00-05:00",
+            "lugar": "NOS PUCP",
+            "direccion": "Av. Camino Real 1037, San Isidro",
+            "ciudad": "Lima",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado-1024x1024.webp",
+                "ancho": 1024,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado-1024x1024.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado-300x300.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado-150x150.webp 150w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado-768x768.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado-640x640.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado-600x600.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado-100x100.webp 100w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Lima-cuadrado.webp 1080w",
+                "alt": ""
+            },
+            "ticket": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-683x1024.webp",
+                "ancho": 683,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-683x1024.webp 683w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-200x300.webp 200w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-768x1152.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-600x900.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas.webp 878w",
+                "alt": "Ticket de entrada confirmada"
+            },
+            "ticket_codigo": "21.4 82.3 57.2 10.6",
+            "galeria": [
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1.webp",
+                    "ancho": 680,
+                    "alto": 435,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-300x192.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-640x409.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-600x384.webp 600w",
+                    "alt": "Pedro José de Zavala expone en el masterclass de Lima"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1.webp",
+                    "ancho": 547,
+                    "alto": 530,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1.webp 547w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1-300x291.webp 300w",
+                    "alt": "Pedro José de Zavala con los asistentes del masterclass de Arequipa"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3.webp",
+                    "ancho": 547,
+                    "alto": 785,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3.webp 547w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3-209x300.webp 209w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3-446x640.webp 446w",
+                    "alt": "Pedro José de Zavala explica en la pizarra"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2.webp",
+                    "ancho": 680,
+                    "alto": 437,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-300x193.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-640x411.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-600x386.webp 600w",
+                    "alt": "Pedro José de Zavala en el escenario del masterclass"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2.webp",
+                    "ancho": 680,
+                    "alto": 275,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-300x121.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-640x259.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-600x243.webp 600w",
+                    "alt": "Asistentes se toman fotos con Pedro José de Zavala en Lima"
+                }
+            ],
+            "incluye": [
+                "Kit de bienvenida",
+                "Coffee break y networking",
+                "Ronda de preguntas y respuestas",
+                "Constancia digital de participación (a solicitud)"
+            ],
+            "para_quien": [
+                "Dueños de negocio que llevan meses con las mismas ventas",
+                "Gerentes y líderes comerciales con equipos que no tienen un método",
+                "Profesionales independientes que atienden a sus propios clientes: médicos, dentistas, abogados, consultores",
+                "Emprendedores que compiten con negocios más grandes o más baratos"
+            ],
+            "agenda": [
+                {
+                    "hora": "Parte 1",
+                    "actividad": "Diagnóstico real de tu negocio: identificas por qué no llegas a tus metas y dónde se te van los clientes"
+                },
+                {
+                    "hora": "Parte 2",
+                    "actividad": "Tu modelo comercial completo: revisas tus canales, tu oferta, tu comunicación y tu entorno para ver qué está frenando tus ventas"
+                },
+                {
+                    "hora": "Parte 3",
+                    "actividad": "Un sistema de gestión comercial: ordenas tu fuerza de ventas, tu producto y la información de tu mercado con un método que puedes repetir"
+                },
+                {
+                    "hora": "Parte 4",
+                    "actividad": "Un plan para aplicar desde el día 1: sales con decisiones concretas para poner en marcha la semana siguiente"
+                },
+                {
+                    "hora": "Cierre",
+                    "actividad": "Preguntas y respuestas con Pedro José de Zavala"
+                }
+            ],
+            "ponentes": [
+                {
+                    "nombre": "Pedro José de Zavala",
+                    "descripcion": "Estratega empresarial y experto en Dirección Comercial. Más de 15 años como Gerente Central de Comercialización del Grupo El Comercio, donde participó en el lanzamiento de Trome y Publimetro. Fue CEO de Circus Grey y Managing Director de Havas Media. Dirigió durante diez años la Maestría en Marketing y Gestión Comercial de la Universidad del Pacífico y es profesor del PAD. No es un consultor que habla de teoría: toma decisiones comerciales todos los días y enseña lo que aplica en su empresa.",
+                    "foto": "/assets/img/masterclass-ventas/pedro-jose-de-zavala.webp",
+                    "destacado": "/assets/img/masterclass-ventas/bestseller.png Autor del bestseller «¿Por qué no vendo más?»"
+                }
+            ],
+            "faq": [
+                {
+                    "pregunta": "¿Hay precio especial si vamos varios de la misma empresa?",
+                    "respuesta": "Sí, hay un precio especial para grupos desde 3 personas. Escríbenos por WhatsApp y coordinamos la inscripción grupal."
+                },
+                {
+                    "pregunta": "¿El masterclass es presencial u online?",
+                    "respuesta": "Es presencial, en el lugar indicado en esta página."
+                },
+                {
+                    "pregunta": "¿Quién organiza?",
+                    "respuesta": "Gurú Motivación, un ecosistema de inspiración y conocimiento que impulsa el desarrollo del Perú a través de su gente, conectando a emprendedores y empresarios con historias reales de quienes están construyendo empresas y un mejor país."
+                }
+            ],
+            "momentos": [],
+            "fases": [],
+            "plano": null,
+            "portada": null,
+            "logo": "",
+            "auspiciadores": [],
+            "asistente_js": "",
+            "variable": false,
+            "entradas": [
+                {
+                    "id": 24,
+                    "nombre": "Entrada general",
+                    "descripcion": "",
+                    "precio": 320,
+                    "precio_regular": 399,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 320,
+            "agotado": false
+        },
+        {
+            "id": 20,
+            "slug": "masterclass-de-negocios-capitulo-ii-huancayo",
+            "slugs_anteriores": [],
+            "nombre": "Masterclass de Negocios capítulo II | Huancayo",
+            "etiqueta": "Masterclass de negocios",
+            "subtitulo": "¿Cuál es el problema de mi empresa?",
+            "resumen": "",
+            "descripcion": "<p>Te ayudamos a identificar el <strong>“dolor”</strong> real de tu negocio mediante un recorrido estratégico.</p>\n",
+            "inicio": "2026-11-19T08:00:00-05:00",
+            "fin": "2026-11-19T11:00:00-05:00",
+            "lugar": "Auditorio de la Universidad Continental",
+            "direccion": "Av. San Carlos 1980",
+            "ciudad": "Huancayo",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO-1024x1024.webp",
+                "ancho": 1024,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO-1024x1024.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO-300x300.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO-150x150.webp 150w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO-768x768.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO-640x640.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO-600x600.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO-100x100.webp 100w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/HUANCAYO.webp 1080w",
+                "alt": "Masterclass de Negocios capítulo II | Huancayo"
+            },
+            "ticket": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-683x1024.webp",
+                "ancho": 683,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-683x1024.webp 683w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-200x300.webp 200w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-768x1152.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-600x900.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios.webp 878w",
+                "alt": "Ticket de entrada confirmada"
+            },
+            "ticket_codigo": "no",
+            "galeria": [
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-1-1024x683.webp",
+                    "ancho": 1024,
+                    "alto": 683,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-1-1024x683.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-1-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-1-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-1-600x400.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-1.webp 1152w",
+                    "alt": "Rubén Sánchez frente a una sala llena de empresarios"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-1-1024x683.webp",
+                    "ancho": 1024,
+                    "alto": 683,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-1-1024x683.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-1-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-1-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-1-600x400.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-1.webp 1152w",
+                    "alt": "Un asistente hace una pregunta durante el masterclass"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-1-1024x683.webp",
+                    "ancho": 1024,
+                    "alto": 683,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-1-1024x683.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-1-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-1-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-1-600x400.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-1.webp 1152w",
+                    "alt": "Rubén Sánchez expone con micrófono"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-1-1024x683.webp",
+                    "ancho": 1024,
+                    "alto": 683,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-1-1024x683.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-1-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-1-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-1-600x400.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-1.webp 1152w",
+                    "alt": "Rubén conversa con una asistente al final de la sesión"
+                }
+            ],
+            "incluye": [
+                "Kit de bienvenida",
+                "Coffee break y networking",
+                "Ronda de preguntas y respuestas",
+                "Constancia digital de participación (a solicitud)"
+            ],
+            "para_quien": [
+                "Dueños de negocio que sienten que la empresa depende completamente de ellos",
+                "Empresarios que venden, pero no crecen de forma ordenada",
+                "Quienes trabajan mucho y no tienen claridad estratégica sobre hacia dónde ir"
+            ],
+            "agenda": [
+                {
+                    "hora": "Bloque 1",
+                    "actividad": "¿Qué está frenando el crecimiento de tu empresa? — ubicar el problema real"
+                },
+                {
+                    "hora": "Bloque 2",
+                    "actividad": "Orden personal y orden empresarial — el límite del negocio es el nivel del empresario"
+                },
+                {
+                    "hora": "Bloque 3",
+                    "actividad": "Las decisiones que están definiendo tu empresa — siempre estás decidiendo, aunque no lo notes"
+                },
+                {
+                    "hora": "Bloque 4",
+                    "actividad": "El problema no es vender: es cómo estás vendiendo — revisar tu forma de vender con honestidad"
+                },
+                {
+                    "hora": "Bloque 5",
+                    "actividad": "Tu empresa está creciendo, pero mal — lo que no se ve también cuenta"
+                },
+                {
+                    "hora": "Bloque 6",
+                    "actividad": "El problema no es crecer: es cómo estás creciendo — entender el riesgo del mal crecimiento"
+                },
+                {
+                    "hora": "Cierre",
+                    "actividad": "Preguntas y respuestas en vivo con Rubén"
+                }
+            ],
+            "ponentes": [
+                {
+                    "nombre": "Rubén Sánchez",
+                    "descripcion": "CEO de Grupo San Antonio. Empresario dedicado a potenciar el ecosistema de negocios y a darles a los peruanos herramientas estratégicas para llevar sus proyectos al siguiente nivel. Ha recorrido 10 ciudades y formado a más de 1,000 empresarios.",
+                    "foto": "/assets/img/masterclass-negocios/ruben-sanchez.webp",
+                    "destacado": ""
+                }
+            ],
+            "faq": [
+                {
+                    "pregunta": "¿Puedo hacerle preguntas a Rubén?",
+                    "respuesta": "Sí. El masterclass cierra con una ronda de preguntas en vivo, donde Rubén responde a partir de su experiencia empresarial real."
+                }
+            ],
+            "momentos": [],
+            "fases": [],
+            "plano": null,
+            "portada": null,
+            "logo": "",
+            "auspiciadores": [],
+            "asistente_js": "",
+            "variable": false,
+            "entradas": [
+                {
+                    "id": 20,
+                    "nombre": "Entrada general",
+                    "descripcion": "",
+                    "precio": 299,
+                    "precio_regular": 399,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 299,
+            "agotado": false
+        },
+        {
+            "id": 86,
+            "slug": "masterclass-de-negocios-trujillo",
+            "slugs_anteriores": [
+                "producto"
+            ],
+            "nombre": "Masterclass de Negocios | Trujillo",
+            "etiqueta": "Masterclass de negocios",
+            "subtitulo": "¿Cuál es el problema de mi empresa?",
+            "resumen": "",
+            "descripcion": "<p>Te ayudamos a identificar el <strong>“dolor”</strong> real de tu negocio mediante un recorrido estratégico.</p>\n",
+            "inicio": "2026-11-21T17:00:00-05:00",
+            "fin": "2026-11-21T20:30:00-05:00",
+            "lugar": "Centro de Convenciones Los Conquistadores",
+            "direccion": "Jirón Ayacucho 372, Trujillo",
+            "ciudad": "Trujillo",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1-1024x1024.jpg",
+                "ancho": 1024,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1-1024x1024.jpg 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1-300x300.jpg 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1-150x150.jpg 150w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1-768x768.jpg 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1-640x640.jpg 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1-600x600.jpg 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1-100x100.jpg 100w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Cuadrado-trujillo-1.jpg 1080w",
+                "alt": ""
+            },
+            "ticket": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-683x1024.webp",
+                "ancho": 683,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-683x1024.webp 683w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-200x300.webp 200w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-768x1152.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-600x900.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios.webp 878w",
+                "alt": "Ticket de entrada confirmada"
+            },
+            "ticket_codigo": "no",
+            "galeria": [],
+            "incluye": [
+                "Kit de bienvenida",
+                "Coffee break y networking",
+                "Ronda de preguntas y respuestas",
+                "Constancia digital de participación (a solicitud)"
+            ],
+            "para_quien": [
+                "Dueños de negocio que sienten que la empresa depende completamente de ellos",
+                "Empresarios que venden, pero no crecen de forma ordenada",
+                "Quienes trabajan mucho y no tienen claridad estratégica sobre hacia dónde ir"
+            ],
+            "agenda": [
+                {
+                    "hora": "Bloque 1",
+                    "actividad": "¿Qué está frenando el crecimiento de tu empresa? — ubicar el problema real"
+                },
+                {
+                    "hora": "Bloque 2",
+                    "actividad": "Orden personal y orden empresarial — el límite del negocio es el nivel del empresario"
+                },
+                {
+                    "hora": "Bloque 3",
+                    "actividad": "Las decisiones que están definiendo tu empresa — siempre estás decidiendo, aunque no lo notes"
+                },
+                {
+                    "hora": "Bloque 4",
+                    "actividad": "El problema no es vender: es cómo estás vendiendo — revisar tu forma de vender con honestidad"
+                },
+                {
+                    "hora": "Bloque 5",
+                    "actividad": "Tu empresa está creciendo, pero mal — lo que no se ve también cuenta"
+                },
+                {
+                    "hora": "Bloque 6",
+                    "actividad": "El problema no es crecer: es cómo estás creciendo — entender el riesgo del mal crecimiento"
+                },
+                {
+                    "hora": "Cierre",
+                    "actividad": "Preguntas y respuestas en vivo con Rubén"
+                }
+            ],
+            "ponentes": [
+                {
+                    "nombre": "Rubén Sánchez",
+                    "descripcion": "CEO de Grupo San Antonio. Empresario dedicado a potenciar el ecosistema de negocios y a darles a los peruanos herramientas estratégicas para llevar sus proyectos al siguiente nivel. Ha recorrido 10 ciudades y formado a más de 1,000 empresarios.",
+                    "foto": "/assets/img/masterclass-negocios/ruben-sanchez.webp",
+                    "destacado": ""
+                }
+            ],
+            "faq": [
+                {
+                    "pregunta": "¿Puedo hacerle preguntas a Rubén?",
+                    "respuesta": "Sí. El masterclass cierra con una ronda de preguntas en vivo, donde Rubén responde a partir de su experiencia empresarial real."
+                }
+            ],
+            "momentos": [],
+            "fases": [],
+            "plano": null,
+            "portada": null,
+            "logo": "",
+            "auspiciadores": [],
+            "asistente_js": "",
+            "variable": false,
+            "entradas": [
+                {
+                    "id": 86,
+                    "nombre": "Entrada general",
+                    "descripcion": "",
+                    "precio": 299,
+                    "precio_regular": 399,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 299,
+            "agotado": false
+        },
+        {
+            "id": 26,
+            "slug": "masterclass-de-ventas-trujillo",
+            "slugs_anteriores": [],
+            "nombre": "Masterclass de ventas | Trujillo",
+            "etiqueta": "Masterclass de ventas",
+            "subtitulo": "¿Por qué no vendo más? Ventas y gestión comercial",
+            "resumen": "<p><strong>Vender poco no es el problema: es el síntoma.</strong> La causa puede estar en tu oferta, tu canal, tu mensaje o tu equipo, y casi nunca es una sola. Si no la encuentras, cualquier esfuerzo por vender más se pierde.</p>",
+            "descripcion": "<h3>¿Te pasa esto?</h3>\n<ul>\n<li>Trabajas más, pero <strong>tus ventas no crecen</strong>.</li>\n<li>Bajas precios y <strong>los clientes igual se van</strong>.</li>\n<li>Tu equipo vende por intuición, <strong>sin un método</strong>.</li>\n<li>No sabes en qué parte del proceso <strong>pierdes al cliente</strong>.</li>\n</ul>\n<p>En este masterclass, Pedro José de Zavala, autor del bestseller «¿Por qué no vendo más?», te ayuda a encontrar esa causa y a salir con un plan para aplicar desde la semana siguiente.</p>\n",
+            "inicio": "2026-11-28T14:00:00-05:00",
+            "fin": "2026-11-28T18:00:00-05:00",
+            "lugar": "Centro de Convenciones Los Conquistadores",
+            "direccion": "Jirón Ayacucho 372",
+            "ciudad": "Trujillo",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto-1024x1024.webp",
+                "ancho": 1024,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto-1024x1024.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto-300x300.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto-150x150.webp 150w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto-768x768.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto-640x640.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto-600x600.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto-100x100.webp 100w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Zavala-Trujillo-prodcuto.webp 1080w",
+                "alt": "Masterclass de ventas | Trujillo"
+            },
+            "ticket": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-683x1024.webp",
+                "ancho": 683,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-683x1024.webp 683w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-200x300.webp 200w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-768x1152.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-600x900.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas.webp 878w",
+                "alt": "Ticket de entrada confirmada"
+            },
+            "ticket_codigo": "21.4 82.3 57.2 10.6",
+            "galeria": [
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1.webp",
+                    "ancho": 680,
+                    "alto": 435,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-300x192.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-640x409.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-600x384.webp 600w",
+                    "alt": "Pedro José de Zavala expone en el masterclass de Lima"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1.webp",
+                    "ancho": 547,
+                    "alto": 530,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1.webp 547w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1-300x291.webp 300w",
+                    "alt": "Pedro José de Zavala con los asistentes del masterclass de Arequipa"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3.webp",
+                    "ancho": 547,
+                    "alto": 785,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3.webp 547w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3-209x300.webp 209w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3-446x640.webp 446w",
+                    "alt": "Pedro José de Zavala explica en la pizarra"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2.webp",
+                    "ancho": 680,
+                    "alto": 437,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-300x193.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-640x411.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-600x386.webp 600w",
+                    "alt": "Pedro José de Zavala en el escenario del masterclass"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2.webp",
+                    "ancho": 680,
+                    "alto": 275,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-300x121.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-640x259.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-600x243.webp 600w",
+                    "alt": "Asistentes se toman fotos con Pedro José de Zavala en Lima"
+                }
+            ],
+            "incluye": [
+                "Kit de bienvenida",
+                "Coffee break y networking",
+                "Ronda de preguntas y respuestas",
+                "Constancia digital de participación (a solicitud)"
+            ],
+            "para_quien": [
+                "Dueños de negocio que llevan meses con las mismas ventas",
+                "Gerentes y líderes comerciales con equipos que no tienen un método",
+                "Profesionales independientes que atienden a sus propios clientes: médicos, dentistas, abogados, consultores",
+                "Emprendedores que compiten con negocios más grandes o más baratos"
+            ],
+            "agenda": [
+                {
+                    "hora": "Parte 1",
+                    "actividad": "Diagnóstico real de tu negocio: identificas por qué no llegas a tus metas y dónde se te van los clientes"
+                },
+                {
+                    "hora": "Parte 2",
+                    "actividad": "Tu modelo comercial completo: revisas tus canales, tu oferta, tu comunicación y tu entorno para ver qué está frenando tus ventas"
+                },
+                {
+                    "hora": "Parte 3",
+                    "actividad": "Un sistema de gestión comercial: ordenas tu fuerza de ventas, tu producto y la información de tu mercado con un método que puedes repetir"
+                },
+                {
+                    "hora": "Parte 4",
+                    "actividad": "Un plan para aplicar desde el día 1: sales con decisiones concretas para poner en marcha la semana siguiente"
+                },
+                {
+                    "hora": "Cierre",
+                    "actividad": "Preguntas y respuestas con Pedro José de Zavala"
+                }
+            ],
+            "ponentes": [
+                {
+                    "nombre": "Pedro José de Zavala",
+                    "descripcion": "Estratega empresarial y experto en Dirección Comercial. Más de 15 años como Gerente Central de Comercialización del Grupo El Comercio, donde participó en el lanzamiento de Trome y Publimetro. Fue CEO de Circus Grey y Managing Director de Havas Media. Dirigió durante diez años la Maestría en Marketing y Gestión Comercial de la Universidad del Pacífico y es profesor del PAD. No es un consultor que habla de teoría: toma decisiones comerciales todos los días y enseña lo que aplica en su empresa.",
+                    "foto": "/assets/img/masterclass-ventas/pedro-jose-de-zavala.webp",
+                    "destacado": "/assets/img/masterclass-ventas/bestseller.png Autor del bestseller «¿Por qué no vendo más?»"
+                }
+            ],
+            "faq": [
+                {
+                    "pregunta": "¿Hay precio especial si vamos varios de la misma empresa?",
+                    "respuesta": "Sí, hay un precio especial para grupos desde 3 personas. Escríbenos por WhatsApp y coordinamos la inscripción grupal."
+                },
+                {
+                    "pregunta": "¿El masterclass es presencial u online?",
+                    "respuesta": "Es presencial, en el lugar indicado en esta página."
+                },
+                {
+                    "pregunta": "¿Quién organiza?",
+                    "respuesta": "Gurú Motivación, un ecosistema de inspiración y conocimiento que impulsa el desarrollo del Perú a través de su gente, conectando a emprendedores y empresarios con historias reales de quienes están construyendo empresas y un mejor país."
+                }
+            ],
+            "momentos": [],
+            "fases": [],
+            "plano": null,
+            "portada": null,
+            "logo": "",
+            "auspiciadores": [],
+            "asistente_js": "",
+            "variable": false,
+            "entradas": [
+                {
+                    "id": 26,
+                    "nombre": "Entrada general",
+                    "descripcion": "",
+                    "precio": 299,
+                    "precio_regular": 399,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 299,
+            "agotado": false
+        },
+        {
+            "id": 15,
+            "slug": "guru-summit-2026-cierre-de-temporada",
+            "slugs_anteriores": [],
+            "nombre": "Gurú Summit 2026 Cierre de temporada",
+            "etiqueta": "Gurú Summit",
+            "subtitulo": "Cerramos la temporada del podcast, en vivo y contigo",
+            "resumen": "El último episodio del año se graba frente a la comunidad Gurú: <strong>podcast en vivo, mentorías y networking</strong>. Esta vez no lo escuchas: lo vives en primera fila.",
+            "descripcion": "<p>Gurú Summit · Cierre de Temporada es el último episodio del año del podcast, grabado en vivo frente a la comunidad. Empresarios, emprendedores y profesionales que escucharon cada episodio se encuentran, por una mañana, cara a cara con los gurús y entre ellos para aprender, conectar y hacer negocios.</p>\n",
+            "inicio": "2026-12-05T08:00:00-05:00",
+            "fin": "2026-12-05T14:00:00-05:00",
+            "lugar": "Nos PUCP",
+            "direccion": "Av. Camino Real 1037, San Isidro",
+            "ciudad": "Lima",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada-1024x1024.webp",
+                "ancho": 1024,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada-1024x1024.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada-300x300.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada-150x150.webp 150w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada-768x768.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada-640x640.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada-600x600.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada-100x100.webp 100w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/summit-portada.webp 1080w",
+                "alt": ""
+            },
+            "ticket": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-summit-683x1024.webp",
+                "ancho": 683,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-summit-683x1024.webp 683w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-summit-200x300.webp 200w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-summit-768x1152.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-summit-600x900.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-summit.webp 878w",
+                "alt": "Ticket de entrada confirmada"
+            },
+            "ticket_codigo": "",
+            "galeria": [
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll1.webp",
+                    "ancho": 800,
+                    "alto": 533,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll1.webp 800w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll1-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll1-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll1-600x400.webp 600w",
+                    "alt": "Así se vive la experiencia Gurú"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll2.webp",
+                    "ancho": 800,
+                    "alto": 533,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll2.webp 800w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll2-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll2-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll2-600x400.webp 600w",
+                    "alt": "Así se vive la experiencia Gurú"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll3.webp",
+                    "ancho": 800,
+                    "alto": 640,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll3.webp 800w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll3-300x240.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll3-768x614.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll3-600x480.webp 600w",
+                    "alt": "Así se vive la experiencia Gurú"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll4.webp",
+                    "ancho": 800,
+                    "alto": 533,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll4.webp 800w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll4-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll4-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll4-600x400.webp 600w",
+                    "alt": "Así se vive la experiencia Gurú"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll5.webp",
+                    "ancho": 800,
+                    "alto": 533,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll5.webp 800w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll5-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll5-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll5-600x400.webp 600w",
+                    "alt": "Así se vive la experiencia Gurú"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll6.webp",
+                    "ancho": 800,
+                    "alto": 534,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll6.webp 800w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll6-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll6-768x513.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/scroll6-600x401.webp 600w",
+                    "alt": "Así se vive la experiencia Gurú"
+                }
+            ],
+            "incluye": [],
+            "para_quien": [
+                "Escuchaste el podcast todo el año | Quieres vivir la experiencia en persona y cara a cara con los gurús.",
+                "Diriges una empresa | Quieres conversar de igual a igual con otros que también toman decisiones grandes.",
+                "Emprendes y buscas el siguiente salto | Tu negocio ya camina, pero sabes que el siguiente salto no lo das solo.",
+                "Eres profesional y lideras equipos | Quieres ampliar tu mirada estratégica más allá de tu empresa.",
+                "Valoras rodearte de gente que suma | Buscas conexiones reales con la comunidad de negocios más grande del Perú."
+            ],
+            "agenda": [],
+            "ponentes": [
+                {
+                    "nombre": "Jinmy Espinoza",
+                    "descripcion": "CEO de Gurú Motivación",
+                    "foto": "/assets/img/summit/jinmy-espinoza.webp",
+                    "destacado": ""
+                },
+                {
+                    "nombre": "Giovanna Cortez",
+                    "descripcion": "Ex CEO de Microsoft",
+                    "foto": "/assets/img/summit/giovanna-cortez.webp",
+                    "destacado": ""
+                },
+                {
+                    "nombre": "Javier Echevarría",
+                    "descripcion": "Fundador de Grupo Hagroy",
+                    "foto": "/assets/img/summit/javier-echevarria.webp",
+                    "destacado": ""
+                },
+                {
+                    "nombre": "Pola Guanilo",
+                    "descripcion": "Cofundadora de R&G",
+                    "foto": "/assets/img/summit/pola-alvarado.webp",
+                    "destacado": ""
+                },
+                {
+                    "nombre": "Alfonso Bustamante",
+                    "descripcion": "Cofundador de Agrícola Prieto",
+                    "foto": "/assets/img/summit/alfonso-bustamante.webp",
+                    "destacado": ""
+                },
+                {
+                    "nombre": "Omar Flórez",
+                    "descripcion": "Líder Técnico de LatamGPT",
+                    "foto": "/assets/img/summit/omar-flores.webp",
+                    "destacado": ""
+                },
+                {
+                    "nombre": "Maisa Mercado",
+                    "descripcion": "CEO de Asertiva Consulting",
+                    "foto": "/assets/img/summit/maisa-mercado.webp",
+                    "destacado": ""
+                },
+                {
+                    "nombre": "Oscar Pizarro",
+                    "descripcion": "CEO de Tai Loy",
+                    "foto": "/assets/img/summit/oscar-pizarro.webp",
+                    "destacado": ""
+                }
+            ],
+            "faq": [],
+            "momentos": [
+                {
+                    "titulo": "El podcast, en vivo",
+                    "texto": "El último episodio de la temporada se graba frente a ti: CEOs y fundadores contando cómo gestionan, cómo deciden y lo que no se cuenta en entrevistas.",
+                    "imagen": "/assets/img/summit/podcast-en-vivo.webp"
+                },
+                {
+                    "titulo": "La comunidad estará reunida",
+                    "texto": "Cientos de empresarios, emprendedores y profesionales que piensan como tú.",
+                    "imagen": "/assets/img/summit/comunidad.webp"
+                },
+                {
+                    "titulo": "IA agéntica aplicada al negocio",
+                    "texto": "Descubre cómo se está transformando el mundo y lo que puede hacer por tu negocio y tus ideas.",
+                    "imagen": "/assets/img/summit/ia-agentica.webp"
+                },
+                {
+                    "titulo": "Mentorías con Gurús",
+                    "texto": "Seis personas y un mentor invitado del podcast, con una dinámica estructurada.",
+                    "imagen": "/assets/img/summit/mentorias.webp"
+                },
+                {
+                    "titulo": "Mentalidad para quien ya lidera",
+                    "texto": "Liderazgo y desarrollo personal para gente que ya está en la cancha: decisiones, presión, equipos y propósito.",
+                    "imagen": "/assets/img/summit/mentalidad.webp"
+                }
+            ],
+            "fases": [
+                {
+                    "nombre": "Preventa Comunidad",
+                    "hasta": "2026-11-22",
+                    "descuento": "30"
+                },
+                {
+                    "nombre": "Preventa",
+                    "hasta": "2026-11-30",
+                    "descuento": "20"
+                },
+                {
+                    "nombre": "Regular",
+                    "hasta": "",
+                    "descuento": "0"
+                }
+            ],
+            "plano": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mapa-zonas-1024x626.webp",
+                "ancho": 1024,
+                "alto": 626,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mapa-zonas-1024x626.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mapa-zonas-300x183.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mapa-zonas-768x470.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mapa-zonas-600x367.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mapa-zonas.webp 1374w",
+                "alt": "Distribución de zonas frente al escenario: Gurú Superfán, Gurú Fan y Comunidad Gurú"
+            },
+            "portada": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/expositores.webp",
+                "ancho": 690,
+                "alto": 530,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/expositores.webp 690w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/expositores-300x230.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/expositores-640x492.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/expositores-600x461.webp 600w",
+                "alt": "Expositores del Gurú Summit 2026"
+            },
+            "logo": "/assets/img/summit/logo-summit-blanco.png",
+            "auspiciadores": [],
+            "asistente_js": "/evento/guru-summit-2026-cierre-de-temporada/summit-bot.js",
+            "variable": true,
+            "entradas": [
+                {
+                    "id": 16,
+                    "nombre": "Comunidad Gurú",
+                    "descripcion": "Acceso presencial | Acceso presencial al cierre de temporada, networking, coffee break y kit oficial del evento.\nKit de bienvenida oficial\nNetworking\nCoffee break\nAcceso a nuestra app de emprendedores (Pulpo Live)\nConstancia digital de participación",
+                    "precio": 250,
+                    "precio_regular": 356,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                },
+                {
+                    "id": 17,
+                    "nombre": "Gurú Fan",
+                    "descripcion": "Cerca del escenario | Ubicación cercana al escenario y una sesión virtual de preguntas y respuestas en vivo con un Gurú.\nTodo lo incluido en Comunidad Gurú\nUbicación cercana al escenario\nSesión virtual de preguntas y respuestas en vivo con un Gurú",
+                    "precio": 300,
+                    "precio_regular": 427,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                },
+                {
+                    "id": 18,
+                    "nombre": "Gurú Superfán",
+                    "descripcion": "Zona más cercana | La zona más cercana al escenario: 100 asientos reservados para vivir el cierre de temporada en primera fila.\nTodo lo incluido en Comunidad Gurú\nAcceso reservado para los primeros 100 asistentes\nUn mes de membresía Premium gratis en nuestro canal de YouTube",
+                    "precio": 360,
+                    "precio_regular": 514,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 250,
+            "agotado": false
+        },
+        {
+            "id": 22,
+            "slug": "masterclass-de-negocios-arequipa",
+            "slugs_anteriores": [
+                "masterclass-de-negocios-capitulo-ii-arequipa"
+            ],
+            "nombre": "Masterclass de Negocios | Arequipa",
+            "etiqueta": "Masterclass de negocios",
+            "subtitulo": "Ordena tu empresa y toma el control de tu crecimiento.",
+            "resumen": "",
+            "descripcion": "",
+            "inicio": "2026-12-10T18:00:00-05:00",
+            "fin": "2026-12-10T22:00:00-05:00",
+            "lugar": "Auditorio Universidad Continental",
+            "direccion": "Av. Los Incas s/n, José Luis Bustamante y Rivero, Arequipa",
+            "ciudad": "Arequipa",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada-1024x1024.webp",
+                "ancho": 1024,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada-1024x1024.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada-300x300.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada-150x150.webp 150w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada-768x768.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada-640x640.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada-600x600.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada-100x100.webp 100w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Arequipa-cuadrada.webp 1080w",
+                "alt": ""
+            },
+            "ticket": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-683x1024.webp",
+                "ancho": 683,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-683x1024.webp 683w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-200x300.webp 200w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-768x1152.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-600x900.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios.webp 878w",
+                "alt": "Ticket de entrada confirmada"
+            },
+            "ticket_codigo": "no",
+            "galeria": [
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-1024x683.webp",
+                    "ancho": 1024,
+                    "alto": 683,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-1024x683.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo-600x400.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/aforo.webp 1152w",
+                    "alt": "Rubén Sánchez frente a una sala llena de empresarios"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-1024x683.webp",
+                    "ancho": 1024,
+                    "alto": 683,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-1024x683.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala-600x400.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/sala.webp 1152w",
+                    "alt": "Un asistente hace una pregunta durante el masterclass"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-1024x683.webp",
+                    "ancho": 1024,
+                    "alto": 683,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-1024x683.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone-600x400.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ruben-expone.webp 1152w",
+                    "alt": "Rubén Sánchez expone con micrófono"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-1024x683.webp",
+                    "ancho": 1024,
+                    "alto": 683,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-1024x683.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-300x200.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-768x512.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria-600x400.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/mentoria.webp 1152w",
+                    "alt": "Rubén conversa con una asistente al final de la sesión"
+                }
+            ],
+            "incluye": [
+                "Kit de bienvenida",
+                "Coffee break y networking",
+                "Ronda de preguntas y respuestas",
+                "Constancia digital de participación (a solicitud)"
+            ],
+            "para_quien": [
+                "Dueños de negocio que sienten que la empresa depende completamente de ellos",
+                "Empresarios que venden, pero no crecen de forma ordenada",
+                "Quienes trabajan mucho y no tienen claridad estratégica sobre hacia dónde ir"
+            ],
+            "agenda": [
+                {
+                    "hora": "Bloque 1",
+                    "actividad": "¿Qué está frenando el crecimiento de tu empresa? — ubicar el problema real"
+                },
+                {
+                    "hora": "Bloque 2",
+                    "actividad": "Orden personal y orden empresarial — el límite del negocio es el nivel del empresario"
+                },
+                {
+                    "hora": "Bloque 3",
+                    "actividad": "Las decisiones que están definiendo tu empresa — siempre estás decidiendo, aunque no lo notes"
+                },
+                {
+                    "hora": "Bloque 4",
+                    "actividad": "El problema no es vender: es cómo estás vendiendo — revisar tu forma de vender con honestidad"
+                },
+                {
+                    "hora": "Bloque 5",
+                    "actividad": "Tu empresa está creciendo, pero mal — lo que no se ve también cuenta"
+                },
+                {
+                    "hora": "Bloque 6",
+                    "actividad": "El problema no es crecer: es cómo estás creciendo — entender el riesgo del mal crecimiento"
+                },
+                {
+                    "hora": "Cierre",
+                    "actividad": "Preguntas y respuestas en vivo con Rubén"
+                }
+            ],
+            "ponentes": [
+                {
+                    "nombre": "Rubén Sánchez",
+                    "descripcion": "CEO de Grupo San Antonio. Empresario dedicado a potenciar el ecosistema de negocios y a darles a los peruanos herramientas estratégicas para llevar sus proyectos al siguiente nivel. Ha recorrido 10 ciudades y formado a más de 1,000 empresarios.",
+                    "foto": "/assets/img/masterclass-negocios/ruben-sanchez.webp",
+                    "destacado": ""
+                }
+            ],
+            "faq": [
+                {
+                    "pregunta": "¿Puedo hacerle preguntas a Rubén?",
+                    "respuesta": "Sí. El masterclass cierra con una ronda de preguntas en vivo, donde Rubén responde a partir de su experiencia empresarial real."
+                }
+            ],
+            "momentos": [],
+            "fases": [],
+            "plano": null,
+            "portada": null,
+            "logo": "",
+            "auspiciadores": [],
+            "asistente_js": "",
+            "variable": false,
+            "entradas": [
+                {
+                    "id": 22,
+                    "nombre": "Entrada general",
+                    "descripcion": "",
+                    "precio": 360,
+                    "precio_regular": 450,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 360,
+            "agotado": false
+        },
+        {
+            "id": 88,
+            "slug": "masterclass-de-negocios-lima",
+            "slugs_anteriores": [
+                "producto"
+            ],
+            "nombre": "Masterclass de Negocios | Lima",
+            "etiqueta": "Masterclass de negocios",
+            "subtitulo": "¿Cuál es el problema de mi empresa?",
+            "resumen": "",
+            "descripcion": "<p>Te ayudamos a identificar el <strong>“dolor”</strong> real de tu negocio mediante un recorrido estratégico.</p>\n",
+            "inicio": "2026-12-16T18:30:00-05:00",
+            "fin": "2026-12-16T22:00:00-05:00",
+            "lugar": "",
+            "direccion": "",
+            "ciudad": "Lima",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado-1024x1024.webp",
+                "ancho": 1024,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado-1024x1024.webp 1024w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado-300x300.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado-150x150.webp 150w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado-768x768.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado-640x640.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado-600x600.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado-100x100.webp 100w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/Lima-cuadrado.webp 1080w",
+                "alt": ""
+            },
+            "ticket": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-683x1024.webp",
+                "ancho": 683,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-683x1024.webp 683w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-200x300.webp 200w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-768x1152.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios-600x900.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-negocios.webp 878w",
+                "alt": "Ticket de entrada confirmada"
+            },
+            "ticket_codigo": "no",
+            "galeria": [],
+            "incluye": [
+                "Kit de bienvenida",
+                "Coffee break y networking",
+                "Ronda de preguntas y respuestas",
+                "Constancia digital de participación (a solicitud)"
+            ],
+            "para_quien": [
+                "Dueños de negocio que sienten que la empresa depende completamente de ellos",
+                "Empresarios que venden, pero no crecen de forma ordenada",
+                "Quienes trabajan mucho y no tienen claridad estratégica sobre hacia dónde ir"
+            ],
+            "agenda": [
+                {
+                    "hora": "Bloque 1",
+                    "actividad": "¿Qué está frenando el crecimiento de tu empresa? — ubicar el problema real"
+                },
+                {
+                    "hora": "Bloque 2",
+                    "actividad": "Orden personal y orden empresarial — el límite del negocio es el nivel del empresario"
+                },
+                {
+                    "hora": "Bloque 3",
+                    "actividad": "Las decisiones que están definiendo tu empresa — siempre estás decidiendo, aunque no lo notes"
+                },
+                {
+                    "hora": "Bloque 4",
+                    "actividad": "El problema no es vender: es cómo estás vendiendo — revisar tu forma de vender con honestidad"
+                },
+                {
+                    "hora": "Bloque 5",
+                    "actividad": "Tu empresa está creciendo, pero mal — lo que no se ve también cuenta"
+                },
+                {
+                    "hora": "Bloque 6",
+                    "actividad": "El problema no es crecer: es cómo estás creciendo — entender el riesgo del mal crecimiento"
+                },
+                {
+                    "hora": "Cierre",
+                    "actividad": "Preguntas y respuestas en vivo con Rubén"
+                }
+            ],
+            "ponentes": [
+                {
+                    "nombre": "Rubén Sánchez",
+                    "descripcion": "CEO de Grupo San Antonio. Empresario dedicado a potenciar el ecosistema de negocios y a darles a los peruanos herramientas estratégicas para llevar sus proyectos al siguiente nivel. Ha recorrido 10 ciudades y formado a más de 1,000 empresarios.",
+                    "foto": "/assets/img/masterclass-negocios/ruben-sanchez.webp",
+                    "destacado": ""
+                }
+            ],
+            "faq": [
+                {
+                    "pregunta": "¿Puedo hacerle preguntas a Rubén?",
+                    "respuesta": "Sí. El masterclass cierra con una ronda de preguntas en vivo, donde Rubén responde a partir de su experiencia empresarial real."
+                }
+            ],
+            "momentos": [],
+            "fases": [],
+            "plano": null,
+            "portada": null,
+            "logo": "",
+            "auspiciadores": [],
+            "asistente_js": "",
+            "variable": false,
+            "entradas": [
+                {
+                    "id": 88,
+                    "nombre": "Entrada general",
+                    "descripcion": "",
+                    "precio": 360,
+                    "precio_regular": 450,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 360,
+            "agotado": false
+        },
+        {
+            "id": 84,
+            "slug": "masterclass-de-ventas-lima-diciembre",
+            "slugs_anteriores": [
+                "producto"
+            ],
+            "nombre": "Masterclass de ventas | Lima Diciembre",
+            "etiqueta": "Masterclass de ventas",
+            "subtitulo": "¿Por qué no vendo más? Ventas y gestión comercial",
+            "resumen": "<p><strong>Vender poco no es el problema: es el síntoma.</strong> La causa puede estar en tu oferta, tu canal, tu mensaje o tu equipo, y casi nunca es una sola. Si no la encuentras, cualquier esfuerzo por vender más se pierde.</p>",
+            "descripcion": "<h3>¿Te pasa esto?</h3>\n<ul>\n<li>Trabajas más, pero <strong>tus ventas no crecen</strong>.</li>\n<li>Bajas precios y <strong>los clientes igual se van</strong>.</li>\n<li>Tu equipo vende por intuición, <strong>sin un método</strong>.</li>\n<li>No sabes en qué parte del proceso <strong>pierdes al cliente</strong>.</li>\n</ul>\n<p>En este masterclass, Pedro José de Zavala, autor del bestseller «¿Por qué no vendo más?», te ayuda a encontrar esa causa y a salir con un plan para aplicar desde la semana siguiente.</p>\n",
+            "inicio": "2026-12-17T18:30:00-05:00",
+            "fin": "2026-12-17T22:00:00-05:00",
+            "lugar": "NOS PUCP",
+            "direccion": "Av. Camino Real 1037, San Isidro",
+            "ciudad": "Lima",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/cuadrado-diciembre.webp",
+                "ancho": 480,
+                "alto": 480,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/cuadrado-diciembre.webp 480w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/cuadrado-diciembre-300x300.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/cuadrado-diciembre-150x150.webp 150w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/cuadrado-diciembre-100x100.webp 100w",
+                "alt": ""
+            },
+            "ticket": {
+                "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-683x1024.webp",
+                "ancho": 683,
+                "alto": 1024,
+                "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-683x1024.webp 683w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-200x300.webp 200w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-768x1152.webp 768w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas-600x900.webp 600w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/ticket-masterclass-ventas.webp 878w",
+                "alt": "Ticket de entrada confirmada"
+            },
+            "ticket_codigo": "21.4 82.3 57.2 10.6",
+            "galeria": [
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1.webp",
+                    "ancho": 680,
+                    "alto": 435,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-300x192.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-640x409.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-1-600x384.webp 600w",
+                    "alt": "Pedro José de Zavala expone en el masterclass de Lima"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1.webp",
+                    "ancho": 547,
+                    "alto": 530,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1.webp 547w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-1-300x291.webp 300w",
+                    "alt": "Pedro José de Zavala con los asistentes del masterclass de Arequipa"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3.webp",
+                    "ancho": 547,
+                    "alto": 785,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3.webp 547w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3-209x300.webp 209w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-3-446x640.webp 446w",
+                    "alt": "Pedro José de Zavala explica en la pizarra"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2.webp",
+                    "ancho": 680,
+                    "alto": 437,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-300x193.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-640x411.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/arequipa-2-600x386.webp 600w",
+                    "alt": "Pedro José de Zavala en el escenario del masterclass"
+                },
+                {
+                    "src": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2.webp",
+                    "ancho": 680,
+                    "alto": 275,
+                    "srcset": "https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2.webp 680w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-300x121.webp 300w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-640x259.webp 640w, https://experiencias.gurumotivacion.com/cms/wp-content/uploads/2026/11/lima-2-600x243.webp 600w",
+                    "alt": "Asistentes se toman fotos con Pedro José de Zavala en Lima"
+                }
+            ],
+            "incluye": [
+                "Kit de bienvenida",
+                "Coffee break y networking",
+                "Ronda de preguntas y respuestas",
+                "Constancia digital de participación (a solicitud)"
+            ],
+            "para_quien": [
+                "Dueños de negocio que llevan meses con las mismas ventas",
+                "Gerentes y líderes comerciales con equipos que no tienen un método",
+                "Profesionales independientes que atienden a sus propios clientes: médicos, dentistas, abogados, consultores",
+                "Emprendedores que compiten con negocios más grandes o más baratos"
+            ],
+            "agenda": [
+                {
+                    "hora": "Parte 1",
+                    "actividad": "Diagnóstico real de tu negocio: identificas por qué no llegas a tus metas y dónde se te van los clientes"
+                },
+                {
+                    "hora": "Parte 2",
+                    "actividad": "Tu modelo comercial completo: revisas tus canales, tu oferta, tu comunicación y tu entorno para ver qué está frenando tus ventas"
+                },
+                {
+                    "hora": "Parte 3",
+                    "actividad": "Un sistema de gestión comercial: ordenas tu fuerza de ventas, tu producto y la información de tu mercado con un método que puedes repetir"
+                },
+                {
+                    "hora": "Parte 4",
+                    "actividad": "Un plan para aplicar desde el día 1: sales con decisiones concretas para poner en marcha la semana siguiente"
+                },
+                {
+                    "hora": "Cierre",
+                    "actividad": "Preguntas y respuestas con Pedro José de Zavala"
+                }
+            ],
+            "ponentes": [
+                {
+                    "nombre": "Pedro José de Zavala",
+                    "descripcion": "Estratega empresarial y experto en Dirección Comercial. Más de 15 años como Gerente Central de Comercialización del Grupo El Comercio, donde participó en el lanzamiento de Trome y Publimetro. Fue CEO de Circus Grey y Managing Director de Havas Media. Dirigió durante diez años la Maestría en Marketing y Gestión Comercial de la Universidad del Pacífico y es profesor del PAD. No es un consultor que habla de teoría: toma decisiones comerciales todos los días y enseña lo que aplica en su empresa.",
+                    "foto": "/assets/img/masterclass-ventas/pedro-jose-de-zavala.webp",
+                    "destacado": "/assets/img/masterclass-ventas/bestseller.png Autor del bestseller «¿Por qué no vendo más?»"
+                }
+            ],
+            "faq": [
+                {
+                    "pregunta": "¿Hay precio especial si vamos varios de la misma empresa?",
+                    "respuesta": "Sí, hay un precio especial para grupos desde 3 personas. Escríbenos por WhatsApp y coordinamos la inscripción grupal."
+                },
+                {
+                    "pregunta": "¿El masterclass es presencial u online?",
+                    "respuesta": "Es presencial, en el lugar indicado en esta página."
+                },
+                {
+                    "pregunta": "¿Quién organiza?",
+                    "respuesta": "Gurú Motivación, un ecosistema de inspiración y conocimiento que impulsa el desarrollo del Perú a través de su gente, conectando a emprendedores y empresarios con historias reales de quienes están construyendo empresas y un mejor país."
+                }
+            ],
+            "momentos": [],
+            "fases": [],
+            "plano": null,
+            "portada": null,
+            "logo": "",
+            "auspiciadores": [],
+            "asistente_js": "",
+            "variable": false,
+            "entradas": [
+                {
+                    "id": 84,
+                    "nombre": "Entrada general",
+                    "descripcion": "",
+                    "precio": 320,
+                    "precio_regular": 399,
+                    "en_oferta": true,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 320,
+            "agotado": false
+        },
+        {
+            "id": 52,
+            "slug": "producto-prueba-1sol",
+            "slugs_anteriores": [],
+            "nombre": "Producto prueba 1sol",
+            "etiqueta": "",
+            "subtitulo": "",
+            "resumen": "",
+            "descripcion": "",
+            "inicio": null,
+            "fin": null,
+            "lugar": "",
+            "direccion": "",
+            "ciudad": "",
+            "mapa_url": "",
+            "video_url": "",
+            "color": "",
+            "landing": "",
+            "imagen": null,
+            "ticket": null,
+            "ticket_codigo": "",
+            "galeria": [],
+            "incluye": [],
+            "para_quien": [],
+            "agenda": [],
+            "ponentes": [],
+            "faq": [],
+            "momentos": [],
+            "fases": [],
+            "plano": null,
+            "portada": null,
+            "logo": "",
+            "auspiciadores": [],
+            "asistente_js": "",
+            "variable": false,
+            "entradas": [
+                {
+                    "id": 52,
+                    "nombre": "Entrada general",
+                    "descripcion": "",
+                    "precio": 1,
+                    "precio_regular": 1,
+                    "en_oferta": false,
+                    "disponible": true,
+                    "stock": null
+                }
+            ],
+            "precio_desde": 1,
+            "agotado": false
+        }
+    ],
+    "pagos": [
+        {
+            "id": "niubiz",
+            "titulo": "Niubiz",
+            "descripcion": "",
+            "mp": null
+        },
+        {
+            "id": "cod",
+            "titulo": "Contra reembolso",
+            "descripcion": "Paga en efectivo al recibir tus entradas. Te escribimos para coordinar.",
+            "mp": null
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+# Experiencias Gurú Motivación
+User-agent: *
+Allow: /
+# Compra y pedidos: páginas privadas de cada cliente, no aportan a la búsqueda
+Disallow: /checkout
+Disallow: /pedido/
+# Panel de WordPress (lo usa la web por dentro; las imágenes sí se pueden mostrar)
+Disallow: /cms/
+Allow: /cms/wp-content/uploads/
+
+Sitemap: https://experiencias.gurumotivacion.com/sitemap.xml

@@ -1,0 +1,336 @@
+/* Checkout y página del pedido: se cargan solo en esas páginas (el resto del sitio usa app.css). */
+.tickets .notice { background: var(--dark-2); color: #d6d6d6; }
+/* Plantilla: Masterclass de negocios */
+
+/* Checkout en 3 pasos */
+.is-checkout .whatsapp-fab { display: none; }
+.checkout__layout { max-width: 760px; }
+.checkout__back { font-size: .88rem; font-weight: 600; color: var(--ink-soft); text-decoration: none; }
+.checkout__back:hover { color: var(--ink); }
+.checkout__title { font-size: clamp(1.6rem, 4vw, 2.3rem); margin: 10px 0 22px; }
+.checkout__note { font-size: .82rem; color: var(--ink-soft); text-align: center; margin: 12px 0 0; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.stepper { list-style: none; display: flex; padding: 0; margin: 0 0 18px; gap: 8px; }
+.stepper li { flex: 1; display: flex; align-items: center; gap: 10px; font-size: .78rem; font-weight: 800; text-transform: uppercase; color: #767676; }
+.stepper li::after { content: ""; flex: 1; height: 2px; background: var(--line); border-radius: 2px; }
+.stepper li:last-child { flex: none; }
+.stepper li:last-child::after { display: none; }
+.stepper li span { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: #e6e6e6; color: #5d5d5d; font-size: .85rem; }
+.stepper li.is-active { color: var(--ink); }
+.stepper li.is-active span { background: var(--black); color: var(--accent); }
+.stepper li.is-done { color: var(--ink); }
+.stepper li.is-done span { background: #fff; color: var(--black); box-shadow: inset 0 0 0 2px var(--black); }
+.stepper li.is-done::after { background: var(--black); opacity: .4; }
+/* Completados atenuados: solo el paso actual se ve al 100%. Vuelven a verse plenos al apuntarlos (se puede regresar). */
+.stepper li.is-done button { opacity: .45; transition: opacity .15s; }
+.stepper li.is-done button:focus-visible { opacity: 1; }
+@media (hover: hover) {
+.stepper li.is-done button:hover { opacity: 1; }
+}
+.stepper button { display: flex; align-items: center; gap: inherit; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-transform: inherit; cursor: pointer; }
+.stepper button:disabled { cursor: default; }
+.stepper li.is-done button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.step { display: flow-root; background: #fff; border-radius: var(--radius); margin-bottom: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.05); transition: opacity .2s; }
+.step.is-locked { opacity: .55; }
+.step__head { display: flex; align-items: center; gap: 14px; padding: 20px 24px; }
+.step__head h2 { flex: 1; margin: 0; font-size: 1.02rem; outline: none; }
+.step__num { flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 900; font-size: .9rem; background: #e6e6e6; color: #5d5d5d; }
+.step.is-active .step__num { background: var(--black); color: var(--accent); }
+/* Pasos: actual = relleno negro; completado = contorno con su número; pendiente = gris. */
+.step.is-done .step__num { background: #fff; color: var(--black); box-shadow: inset 0 0 0 2px var(--black); }
+.step__edit { border: 0; background: none; padding: 6px 0; font: inherit; font-size: .85rem; font-weight: 700; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.step__summary { margin: -12px 24px 18px 70px; font-size: .92rem; color: var(--ink-soft); }
+.step:not(.is-done) .step__summary, .step__summary:empty { display: none; }
+/* Entrada elegida (paso 1 cerrado) */
+.pick { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "img info total" "img line total"; align-items: center; column-gap: 14px; row-gap: 3px;
+  width: calc(100% - 48px); margin: -6px 24px 22px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px;
+  background: var(--bg-light); font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
+@media (hover: hover) {
+.pick:hover { border-color: var(--black); }
+}
+.pick img { grid-area: img; width: 48px; height: 48px; border-radius: 8px; object-fit: cover; }
+.pick__info { grid-area: info; display: grid; gap: 1px; min-width: 0; align-self: end; }
+.pick__name { font-weight: 800; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pick__date { font-size: .8rem; color: var(--ink-soft); }
+.pick__line { grid-area: line; align-self: start; font-size: .88rem; line-height: 1.3; }
+.pick__line b { font-weight: 700; }
+.pick__coupon { margin-left: 4px; padding: 1px 8px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 30%, #fff); color: var(--ink); font-weight: 700; white-space: nowrap; }
+.pick__coupon:empty { display: none; }
+.pick__coupon::before { content: " · "; color: var(--ink-soft); }
+.pick__label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--ink-soft); }
+.pick__total { grid-area: total; display: grid; justify-items: end; line-height: 1.15; }
+.pick__total del { font-size: .78rem; color: #6b6b6b; }
+.pick__total del:empty { display: none; }
+.pick__total strong { font-size: 1.15rem; font-weight: 900; white-space: nowrap; }
+/* Paso 1 abierto: el evento arriba de las opciones, para saber qué se compra antes de continuar */
+.step-event { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 14px; margin: 0 0 18px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.step-event img { width: 64px; height: 64px; border-radius: 10px; object-fit: cover; }
+.step-event p { margin: 0; }
+.step-event__name { font-weight: 800; font-size: 1.05rem; line-height: 1.25; }
+.step-event__meta { margin-top: 4px !important; font-size: .85rem; color: var(--ink-soft); }
+.step__body { padding: 0 24px 24px; }
+.step__hint { font-size: .92rem; color: var(--ink-soft); margin: 0 0 16px; }
+.step__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin: 18px 0 20px; }
+.step__row .step__hint { margin: 0; }
+.option--single { grid-template-columns: 1fr auto; cursor: default; border-color: var(--black); }
+.option__info { display: grid; gap: 2px; }
+.option__name { font-weight: 800; text-transform: uppercase; }
+.option__desc { font-size: .88rem; color: var(--ink-soft); }
+.option__price { display: grid; text-align: right; line-height: 1.25; }
+.option__price del { font-size: .82rem; color: #6b6b6b; }
+.option__price strong { font-size: 1.15rem; font-weight: 900; }
+.option__price small { font-weight: 800; color: #d93025; text-transform: uppercase; font-size: .75rem; }
+/* Formularios */
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; }
+.field { min-width: 0; }
+.field--full { grid-column: 1 / -1; }
+.field label, .coupon > label { display: block; margin-bottom: 6px; font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
+.field abbr { color: #d93025; text-decoration: none; }
+.field input[aria-invalid="true"] { border-color: #d93025; background: #fff6f5; }
+.field__error { display: block; margin-top: 5px; font-size: .8rem; font-weight: 600; color: #d93025; }
+.field__error:empty { display: none; }
+.field__status { display: block; margin-top: 5px; font-size: .8rem; color: var(--ink-soft); }
+.field__status:empty { display: none; }
+.field__status.is-ok { color: var(--ink); font-weight: 600; }
+.field__status.is-error { color: #d93025; }
+.step__badge { flex: none; padding: 4px 10px; border-radius: 999px; background: var(--bg-light); font-size: .75rem; font-weight: 800; }
+.step__badge:empty { display: none; }
+/* Asistentes en acordeón */
+.attendee { min-width: 0; margin: 0 0 12px; padding: 0; border: 1px solid var(--line); border-radius: 14px; transition: border-color .15s, box-shadow .15s; }
+.attendee.is-open { border-color: var(--black); box-shadow: 0 6px 20px rgba(0,0,0,.06); }
+.attendee__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; padding: 14px 16px; }
+.attendee__toggle { flex: 1 1 220px; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.attendee__toggle:disabled { cursor: default; }
+.attendee__num { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: #e6e6e6; font-weight: 900; font-size: .85rem; }
+.attendee.is-open .attendee__num { background: var(--black); color: var(--accent); }
+.attendee.is-complete:not(.is-open) .attendee__num { background: var(--accent); color: var(--on-accent); font-size: 0; }
+.attendee.is-complete:not(.is-open) .attendee__num::after { content: "✓"; font-size: .85rem; }
+.attendee__title { display: grid; min-width: 0; }
+.attendee__title strong { font-size: 1rem; }
+.attendee__title small { font-size: .82rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.attendee__title small:empty { display: none; }
+.attendee:not(.is-complete):not(.is-open) .attendee__title small { color: #b06000; font-weight: 700; }
+.attendee__body { padding: 4px 16px 18px; }
+.attendee__next { margin-top: 16px; }
+.switch--sm { font-size: .85rem; }
+/* "Soy quien paga": si baja a otra línea (celular), queda alineado con el nombre del participante, no suelto */
+.attendee__head > .switch { margin-left: 42px; }
+/* Paso 3 */
+.payer-card { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; padding: 14px 16px; border-radius: 14px; background: color-mix(in srgb, var(--accent) 14%, #fff); border: 1px solid color-mix(in srgb, var(--accent) 60%, #fff); }
+.payer-card__avatar { flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--black); color: var(--accent); font-weight: 900; }
+.payer-card__info { flex: 1; min-width: 0; display: grid; line-height: 1.35; }
+.payer-card__info span:last-child { font-size: .85rem; color: var(--ink-soft); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.payer-card__label { font-size: .72rem; font-weight: 700; text-transform: uppercase; color: var(--ink-soft); }
+.fields--after { margin-top: 14px; }
+.coupon__row { margin-top: 12px; }
+.field .check { display: flex; align-items: flex-start; gap: 12px; margin: 4px 0 18px; font-size: .9rem; font-weight: 500; line-height: 1.5;
+  text-transform: none; letter-spacing: normal; cursor: pointer; }
+.check input { flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--black); }
+.check a { font-weight: 700; }
+.field__suggest { display: block; margin-top: 6px; padding: 0; border: 0; background: none; font: inherit; font-size: .82rem; color: var(--ink); cursor: pointer; text-align: left; }
+.field__suggest strong { text-decoration: underline; text-underline-offset: 2px; }
+/* Barra fija con el total (móvil) */
+.checkout-bar { display: none; }
+@media (max-width: 900px) {
+.is-checkout { padding-bottom: 84px; }
+.is-checkout .step__cta { display: none; }
+.checkout-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -8px 24px rgba(0,0,0,.08); }
+.checkout-bar__total { display: grid; line-height: 1.2; text-decoration: none; }
+.checkout-bar__total span { font-size: .75rem; font-weight: 700; text-transform: uppercase; color: var(--ink-soft); }
+.checkout-bar__total small { font-weight: 500; text-transform: none; }
+.checkout-bar__total strong { font-size: 1.25rem; font-weight: 900; }
+.checkout-bar .btn { flex: 1; max-width: 240px; padding: 15px 18px; white-space: nowrap; }
+}
+.switch { position: relative; display: inline-flex; align-items: center; gap: 10px; font-size: .9rem; font-weight: 600; cursor: pointer; user-select: none; }
+.switch--block { display: flex; margin: 20px 0 16px; text-transform: uppercase; font-size: .82rem; font-weight: 700; }
+.switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.switch__track { position: relative; flex: none; width: 46px; height: 26px; border-radius: 999px; background: #cfcfcf; transition: background .2s; }
+.switch__track::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .2s; }
+.switch input:checked + .switch__track { background: var(--accent); }
+.switch input:checked + .switch__track::after { transform: translateX(20px); }
+.switch input:focus-visible + .switch__track { outline: 3px solid var(--black); outline-offset: 2px; }
+.pay-methods { border: 0; padding: 0; margin: 24px 0 0; display: grid; gap: 10px; }
+.pay-methods legend { margin-bottom: 8px; font-size: .74rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
+.option--pay { grid-template-columns: auto 1fr; padding: 14px 16px; }
+.option--pay .option__name { text-transform: none; }
+.coupon { margin: 24px 0 20px; padding-top: 20px; border-top: 1px dashed var(--line); }
+.coupon__label { display: block; margin-bottom: 8px; font-size: .92rem; font-weight: 700; color: var(--ink); }
+.coupon__row { display: flex; gap: 10px; }
+.coupon__row .input { flex: 1; text-transform: uppercase; }
+.coupon__row .input[readonly] { background: color-mix(in srgb, var(--accent) 15%, #fff); border-color: var(--accent); }
+.coupon__msg { margin: 8px 0 0; font-size: .85rem; font-weight: 600; }
+.coupon__msg:empty { display: none; }
+/* Confirmaciones en los colores de la marca: texto negro con un check sobre el color del evento (no verde) */
+.coupon__msg.is-ok:not(:empty), .field__status.is-ok:not(:empty) { display: flex; align-items: center; gap: 7px; color: var(--ink); }
+.coupon__msg.is-ok::before, .field__status.is-ok::before { content: ""; flex: none; width: 16px; height: 16px; border-radius: 50%;
+  background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4.5 8.2 2.3 2.3 4.7-4.9' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat; }
+.coupon__msg.is-error { color: #d93025; }
+.btn--dark { background: var(--black); color: #fff; }
+.btn--lg { padding: 18px 30px; font-size: 1rem; }
+.btn.is-loading { position: relative; color: transparent; }
+.btn.is-loading::after { content: ""; position: absolute; width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--on-accent);
+  border-right-color: transparent; animation: spin .7s linear infinite; }
+.form-error { margin-bottom: 14px; padding: 12px 16px; border-radius: 10px; background: #fff0ef; color: #a50e0e; font-weight: 600; font-size: .92rem; }
+@media (max-width: 560px) {
+.fields { grid-template-columns: 1fr; }
+.step__head { padding: 16px 18px; gap: 12px; }
+.step__body { padding: 0 18px 20px; }
+.step__summary { margin: -8px 18px 16px 62px; }
+.pick { width: calc(100% - 36px); margin: -4px 18px 18px; padding: 12px; column-gap: 0; row-gap: 10px;
+    grid-template-columns: auto 1fr auto; grid-template-areas: "img info info" "line line total"; }
+.pick img { width: 44px; height: 44px; margin-right: 12px; }
+.pick__info { align-self: center; }
+.pick__line, .pick__total { padding-top: 10px; border-top: 1px dashed var(--line); align-self: stretch; }
+.pick__line { display: grid; gap: 2px; align-content: center; padding-right: 12px; }
+.pick__line > span { white-space: nowrap; }
+.pick__dot { display: none; }
+.pick__coupon::before { content: none; }
+.step-event img { width: 52px; height: 52px; }
+.step-event { gap: 12px; }
+.stepper li { font-size: .68rem; gap: 6px; }
+.stepper li span { width: 26px; height: 26px; }
+.attendee__head { padding: 14px; }
+.attendee__head .switch { margin-left: 42px; }
+.attendee__body { padding: 4px 14px 16px; }
+}
+/* ---------------------------------------------------------------------
+ * Página del pedido (Figma "ticket final compra")
+ * ------------------------------------------------------------------ */
+.is-order .whatsapp-fab { display: none; }
+.order__decor img { position: absolute; pointer-events: none; user-select: none; }
+.order__arc { width: 834px; max-width: none; }
+.order__arc--1 { left: calc(50% - 79px); top: -70px; transform: rotate(154.2deg); }
+.order__arc--2 { left: calc(50% - 537px); top: 356px; transform: rotate(-25.8deg); }
+.order__shadow { width: 250px; }
+.order__shadow--1 { left: calc(50% - 600px); top: -20px; transform: rotate(27.94deg); }
+.order__shadow--2 { left: calc(50% + 400px); bottom: -150px; transform: rotate(-42.05deg); }
+.order__inner { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.order__title { margin: 0; font-size: clamp(1.75rem, 5vw, 2.2rem); font-weight: 800; letter-spacing: -.01em; text-transform: none; }
+.order__lead { margin: 6px 0 0; font-size: clamp(1.1rem, 3.4vw, 1.45rem); }
+.order__note { margin: 18px 0 0; font-size: 1rem; font-weight: 300; letter-spacing: .1em; }
+.order__more { margin-top: 14px; font-weight: 700; color: #000; text-decoration: underline; text-underline-offset: 3px; }
+.order__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; align-items: center; margin-top: 28px; }
+.order__tickets { list-style: none; margin: 22px 0 0; padding: 0; display: flex; justify-content: center; gap: 24px; width: 100%; }
+.order__ticket { flex: 0 0 min(430px, 86vw); scroll-snap-align: center; }
+.order__holder { margin: 4px 0 0; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+.eticket { position: relative; margin: 0 auto; }
+.eticket--art img { display: block; width: 100%; height: auto; }
+/* Talón: tapa el código de barras de muestra de la imagen y pone el real (misma posición que la plantilla de Figma). */
+.eticket--art .eticket__stub { position: absolute; left: 21.5%; right: 21.5%; top: 80.6%; height: 11.6%; border-radius: 6px; background: #E3E0DD; box-shadow: 0 0 6px 5px #E3E0DD; }
+.eticket__stub { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #111; }
+.eticket__pending { font-size: clamp(.95rem, 4vw, 1.2rem); font-weight: 900; text-transform: uppercase; letter-spacing: .06em; }
+/* Ticket automático (eventos sin imagen propia) */
+.eticket--auto { width: min(380px, 86vw); padding: 0; border-radius: 18px; overflow: hidden; color: #fff; text-align: center;
+  background: radial-gradient(120% 60% at 85% 55%, color-mix(in srgb, var(--accent) 45%, transparent), transparent 60%),
+              linear-gradient(160deg, #1a1a1a, #050505 70%);
+  -webkit-mask: radial-gradient(circle 14px at 0 calc(100% - 120px), #0000 97%, #000) left / 51% 100% no-repeat,
+                radial-gradient(circle 14px at 100% calc(100% - 120px), #0000 97%, #000) right / 51% 100% no-repeat;
+          mask: radial-gradient(circle 14px at 0 calc(100% - 120px), #0000 97%, #000) left / 51% 100% no-repeat,
+                radial-gradient(circle 14px at 100% calc(100% - 120px), #0000 97%, #000) right / 51% 100% no-repeat;
+  box-shadow: 0 20px 40px rgba(0,0,0,.25); }
+.eticket__top { margin: 0; padding: 22px 20px 18px; font-size: 1.35rem; font-weight: 800; border-bottom: 2px dotted rgba(255,255,255,.55); }
+.eticket__main { padding: 26px 22px 24px; display: grid; gap: 6px; border-bottom: 2px dotted rgba(255,255,255,.55); }
+.eticket__kicker { margin: 0; font-size: 1rem; }
+.eticket__city { margin: 0; font-size: clamp(2.2rem, 11vw, 3rem); font-weight: 900; line-height: 1; text-transform: uppercase; color: var(--accent); }
+.eticket__name { margin: 4px 0 0; font-weight: 700; line-height: 1.25; }
+.eticket__meta { list-style: none; margin: 14px 0 0; padding: 10px 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px;
+  border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); border-radius: 999px; font-size: .78rem; font-weight: 700; text-transform: uppercase; }
+.eticket__type { margin: 0; padding: 22px 16px; font-size: clamp(1.8rem, 9vw, 2.6rem); font-weight: 900; line-height: 1; text-transform: uppercase; letter-spacing: -.01em; }
+.eticket--auto .eticket__stub { height: 120px; padding: 16px 36px; background: #E3E0DD; }
+@media (max-width: 720px) {
+.order__arc { width: 560px; }
+.order__arc--1 { left: 10%; top: -60px; }
+.order__arc--2 { left: -45%; top: 320px; }
+.order__shadow { width: 150px; }
+.order__shadow--1 { left: -70px; top: -40px; }
+.order__shadow--2 { left: auto; right: -90px; bottom: -150px; }
+}
+/* El título del paso queda visible bajo el encabezado fijo al avanzar. */
+.step, .attendee, .form-error { scroll-margin-top: 88px; }
+/* El paso que se abre aparece con un fundido corto en vez de un salto. */
+.step__body:not([hidden]), .attendee__body:not([hidden]) { animation: reveal .22s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+.btn.is-loading::after { animation-duration: 1.4s !important; animation-iteration-count: infinite !important; }
+}
+/* ---------------------------------------------------------------------
+ * Jerarquía tipográfica del checkout (solo aquí; la landing conserva su estilo)
+ *   A · 800  → lo que decide la compra: el total y el botón principal.
+ *   B · 700  → títulos de paso, evento, opción elegida y su precio.
+ *   C · 600  → etiquetas, opciones no elegidas, enlaces e interruptores.
+ *   D · 400  → datos de apoyo (fechas, descripciones, ayudas), en gris.
+ * Mayúsculas solo en etiquetas mínimas (pasos, "Zona", "Total") y en los botones.
+ * ------------------------------------------------------------------ */
+.is-checkout .checkout__title { font-size: clamp(1.35rem, 4.6vw, 1.9rem); font-weight: 700; text-transform: none; letter-spacing: -.02em; line-height: 1.15; }
+.is-checkout .stepper li { font-size: .7rem; font-weight: 600; letter-spacing: .04em; }
+.is-checkout .stepper li.is-active { font-weight: 700; }
+.is-checkout .step__head h2 { font-size: 1.02rem; font-weight: 700; text-transform: none; letter-spacing: -.01em; }
+.is-checkout .step__num, .is-checkout .attendee__num { font-weight: 700; }
+.is-checkout .step__badge { font-weight: 600; color: var(--ink-soft); }
+.is-checkout .step-event__name, .is-checkout .pick__name { font-weight: 700; }
+.is-checkout .option__name { font-weight: 600; text-transform: none; font-size: 1rem; }
+.is-checkout .option:has(input:checked) .option__name, .is-checkout .option--single .option__name { font-weight: 700; }
+.is-checkout .option__price strong { font-size: 1.05rem; font-weight: 700; }
+.is-checkout .option:not(:has(input:checked)):not(.option--single) .option__price strong { font-weight: 600; color: var(--ink-soft); }
+.is-checkout .pick__line b { font-weight: 600; }
+.is-checkout .pick__total strong { font-size: 1.1rem; font-weight: 800; }
+.is-checkout .attendee__title strong { font-weight: 600; }
+.is-checkout .field label, .is-checkout .pay-methods legend { font-size: .82rem; font-weight: 600; text-transform: none; letter-spacing: 0; }
+.is-checkout .field abbr, .is-checkout .pay-methods abbr { color: var(--ink-soft); font-weight: 400; text-decoration: none; }
+.is-checkout .switch--block { font-size: .92rem; font-weight: 600; text-transform: none; }
+.is-checkout .switch--sm { font-weight: 500; }
+.is-checkout .check a, .is-checkout .step__edit { font-weight: 600; }
+.is-checkout .check { font-weight: 400; }
+.is-checkout .payer-card strong { font-weight: 600; }
+.is-checkout .payer-card__avatar { font-weight: 700; }
+.is-checkout .btn--dark { font-weight: 700; }
+@media (max-width: 900px) {
+.is-checkout .checkout-bar__total strong { font-size: 1.15rem; font-weight: 800; }
+.is-checkout .checkout-bar__total span { font-weight: 600; }
+}
+@media (max-width: 560px) {
+.is-checkout .checkout__title { margin: 6px 0 16px; }
+.is-checkout .option { padding: 14px 16px; gap: 12px; }
+.is-checkout .option:has(.ribbon) { padding-right: 56px; } /* el precio no queda bajo el cintillo */
+.is-checkout .option__name { font-size: .95rem; }
+.is-checkout .option__desc { font-size: .82rem; line-height: 1.45; }
+.is-checkout .step-event__name { font-size: 1rem; }
+.is-checkout .step-event__meta { font-size: .8rem; }
+.is-checkout .qty--light { flex: 1; justify-content: space-between; }
+.is-checkout .qty--light label { font-size: .92rem; font-weight: 500; white-space: nowrap; }
+}
+/* Home: evento más cercano — franja compacta que se lee de izquierda a derecha:
+   miniatura → "Evento más cercano · empieza en…" (gris, pequeño) → título (lo más fuerte) → fecha y lugar (gris) → precio y compra */
+.next { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; align-items: center; gap: 22px; padding: 14px 22px 14px 14px; border-radius: var(--radius); color: #fff;
+  background: radial-gradient(50% 140% at 100% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 60%), #0b0b0b;
+  box-shadow: 0 14px 32px -18px rgba(0,0,0,.5); }
+@media (max-width: 999px) {
+.next { grid-template-columns: 80px minmax(0, 1fr); gap: 12px 16px; padding: 12px 16px 14px 12px; }
+}
+@media (max-width: 639px) {
+.next { grid-template-columns: 72px minmax(0, 1fr); padding: 12px; }
+}
+.is-home .next { border-radius: var(--r-lg); }
+/* Material oscuro */
+.is-home .next { background: var(--dark-surface); box-shadow: var(--dark-shadow); color: #fff; }
+/* Mercado Pago en el checkout: el formulario del plugin (sus estilos llegan con su CSS) bajo la opción elegida */
+.mp-panel[hidden] { display: none !important; }
+.mp-panel { margin: -12px 0 0 !important; padding: 20px 18px 22px !important; border: 2px solid var(--black); border-top: 0;
+  border-radius: 0 0 14px 14px; background: #fff; }
+.option--pay:has(input:checked):has(+ .mp-panel:not([hidden])) { border-radius: 14px 14px 0 0; }
+.mp-panel .mp-checkout-custom-load { height: 220px !important; border-radius: 10px; }
+.mp-panel .mp-installments-note { margin: 8px 0 0; font-size: 12px; color: var(--ink-soft); }
+/* Los campos seguros de Mercado Pago necesitan margen interior (el plugin lo deja a sus propios estilos). */
+.mp-panel #mp-checkout-custom-root #mp-custom-checkout-form-container #form-checkout__cardNumber-container,
+.mp-panel #mp-checkout-custom-root #mp-custom-checkout-form-container #form-checkout__expirationDate-container,
+.mp-panel #mp-checkout-custom-root #mp-custom-checkout-form-container #form-checkout__securityCode-container { padding-left: 12px !important; }
+.mp-panel #mp-checkout-custom-root #mp-custom-checkout-form-container #form-checkout__expirationDate-container { padding-right: 12px !important; }
+@media (max-width: 720px) {
+.order__shadow { display: none; }
+.order__ticket { position: relative; isolation: isolate; }
+.order__ticket::before, .order__ticket::after { content: ""; position: absolute; z-index: -1; top: 7%; bottom: 7%; left: 14%; right: 14%; opacity: .5;
+    background: url("../img/pedido/ticket-sombra-1.svg") center / 100% 100% no-repeat; transform-origin: 50% 90%; pointer-events: none; }
+.order__ticket::before { transform: translateX(-24%) rotate(-9deg); }
+.order__ticket::after { background-image: url("../img/pedido/ticket-sombra-2.svg"); transform: translateX(24%) rotate(9deg); }
+}
